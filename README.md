@@ -2,7 +2,6 @@
 
 > An intelligent peer-to-peer learning platform where users learn and teach skills with AI-powered matching, quiz-based verification, and credit-based session economy.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?logo=vercel)](https://ai-powered-skill-swap-platform.vercel.app)
 
 ---
 
