@@ -1,0 +1,391 @@
+﻿python.exe : 
+<string>:1: 
+FutureWarning: 
+At line:1 char:1
++ & "d:\AI POWERED\back
+end\venv_new\Scripts\py
+thon.exe" -c "import 
+os;  ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (<string>:1: F   
+ utureWarning: :Str    
+ing) [], RemoteExc    
+eption
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+
+All support for the 
+`google.generativeai` 
+package has ended. It 
+will no longer be 
+receiving 
+updates or bug fixes. 
+Please switch to the 
+`google.genai` package 
+as soon as possible.
+See README for more 
+details:
+
+https://github.com/goog
+le-gemini/deprecated-ge
+nerative-ai-python/blob
+/main/README.md
+
+Traceback (most recent 
+call last):
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\google\api_c
+ore\grpc_helpers.py", 
+line 55, in 
+error_remapped_callable
+    return 
+callable_(*args, 
+**kwargs)
+           ^^^^^^^^^^^^
+^^^^^^^^^^^^^^
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\grpc\_interc
+eptor.py", line 276, 
+in __call__
+    response, 
+ignored_call = 
+self._with_call(
+                       
+      ^^^^^^^^^^^^^^^^
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\grpc\_interc
+eptor.py", line 331, 
+in _with_call
+    return 
+call.result(), call
+           
+^^^^^^^^^^^^^
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\grpc\_channe
+l.py", line 438, in 
+result
+    raise self
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\grpc\_interc
+eptor.py", line 314, 
+in continuation
+    response, call = se
+lf._thunk(new_method).w
+ith_call(
+                     ^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\grpc\_channe
+l.py", line 1173, in 
+with_call
+    return _end_unary_r
+esponse_blocking(state,
+ call, True, None)
+           ^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\grpc\_channe
+l.py", line 990, in _en
+d_unary_response_blocki
+ng
+    raise _InactiveRpcE
+rror(state)  # pytype: 
+disable=not-instantiabl
+e
+    ^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^
+grpc._channel._Inactive
+RpcError: 
+<_InactiveRpcError of 
+RPC that terminated 
+with:
+	status = StatusCode.RE
+SOURCE_EXHAUSTED
+	details = "You 
+exceeded your current 
+quota, please check 
+your plan and billing 
+details. For more 
+information on this 
+error, head to: https:/
+/ai.google.dev/gemini-a
+pi/docs/rate-limits. 
+To monitor your 
+current usage, head 
+to: https://ai.dev/rate
+-limit. 
+* Quota exceeded for 
+metric: generativelangu
+age.googleapis.com/gene
+rate_content_free_tier_
+input_token_count, 
+limit: 0, model: 
+gemini-2.0-flash
+* Quota exceeded for 
+metric: generativelangu
+age.googleapis.com/gene
+rate_content_free_tier_
+requests, limit: 0, 
+model: gemini-2.0-flash
+* Quota exceeded for 
+metric: generativelangu
+age.googleapis.com/gene
+rate_content_free_tier_
+requests, limit: 0, 
+model: gemini-2.0-flash
+Please retry in 
+23.305836929s."
+	debug_error_string = 
+"UNKNOWN:Error 
+received from peer ipv6
+:%5B2001:4860:4802:36::
+223%5D:443 
+{grpc_status:8, 
+grpc_message:"You 
+exceeded your current 
+quota, please check 
+your plan and billing 
+details. For more 
+information on this 
+error, head to: https:/
+/ai.google.dev/gemini-a
+pi/docs/rate-limits. 
+To monitor your 
+current usage, head 
+to: https://ai.dev/rate
+-limit. \n* Quota 
+exceeded for metric: ge
+nerativelanguage.google
+apis.com/generate_conte
+nt_free_tier_input_toke
+n_count, limit: 0, 
+model: 
+gemini-2.0-flash\n* 
+Quota exceeded for 
+metric: generativelangu
+age.googleapis.com/gene
+rate_content_free_tier_
+requests, limit: 0, 
+model: 
+gemini-2.0-flash\n* 
+Quota exceeded for 
+metric: generativelangu
+age.googleapis.com/gene
+rate_content_free_tier_
+requests, limit: 0, 
+model: gemini-2.0-flash
+\nPlease retry in 
+23.305836929s."}"
+>
+
+The above exception 
+was the direct cause 
+of the following 
+exception:
+
+Traceback (most recent 
+call last):
+  File "<string>", 
+line 1, in <module>
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\google\gener
+ativeai\generative_mode
+ls.py", line 331, in 
+generate_content
+    response = self._cl
+ient.generate_content(
+               ^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\google\ai\ge
+nerativelanguage_v1beta
+\services\generative_se
+rvice\client.py", line 
+835, in 
+generate_content
+    response = rpc(
+               ^^^^
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\google\api_c
+ore\gapic_v1\method.py"
+, line 128, in __call__
+    return 
+wrapped_func(*args, 
+**kwargs)
+           ^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\google\api_c
+ore\retry\retry_unary.p
+y", line 294, in 
+retry_wrapped_func
+    return 
+retry_target(
+           
+^^^^^^^^^^^^^
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\google\api_c
+ore\retry\retry_unary.p
+y", line 156, in 
+retry_target
+    next_sleep = 
+_retry_error_helper(
+                 
+^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\google\api_c
+ore\retry\retry_base.py
+", line 216, in 
+_retry_error_helper
+    raise final_exc 
+from source_exc
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\google\api_c
+ore\retry\retry_unary.p
+y", line 147, in 
+retry_target
+    result = target()
+             ^^^^^^^^
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\google\api_c
+ore\timeout.py", line 
+130, in 
+func_with_timeout
+    return func(*args, 
+**kwargs)
+           
+^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI POWERED\b
+ackend\venv_new\Lib\sit
+e-packages\google\api_c
+ore\grpc_helpers.py", 
+line 57, in 
+error_remapped_callable
+    raise exceptions.fr
+om_grpc_error(exc) 
+from exc
+google.api_core.excepti
+ons.ResourceExhausted: 
+429 You exceeded your 
+current quota, please 
+check your plan and 
+billing details. For 
+more information on 
+this error, head to: ht
+tps://ai.google.dev/gem
+ini-api/docs/rate-limit
+s. To monitor your 
+current usage, head 
+to: https://ai.dev/rate
+-limit. 
+* Quota exceeded for 
+metric: generativelangu
+age.googleapis.com/gene
+rate_content_free_tier_
+input_token_count, 
+limit: 0, model: 
+gemini-2.0-flash
+* Quota exceeded for 
+metric: generativelangu
+age.googleapis.com/gene
+rate_content_free_tier_
+requests, limit: 0, 
+model: gemini-2.0-flash
+* Quota exceeded for 
+metric: generativelangu
+age.googleapis.com/gene
+rate_content_free_tier_
+requests, limit: 0, 
+model: gemini-2.0-flash
+Please retry in 
+23.305836929s. [links {
+  description: "Learn 
+more about Gemini API 
+quotas"
+  url: "https://ai.goog
+le.dev/gemini-api/docs/
+rate-limits"
+}
+, violations {
+  quota_metric: "genera
+tivelanguage.googleapis
+.com/generate_content_f
+ree_tier_input_token_co
+unt"
+  quota_id: "GenerateCo
+ntentInputTokensPerMode
+lPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: 
+"gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "genera
+tivelanguage.googleapis
+.com/generate_content_f
+ree_tier_requests"
+  quota_id: "GenerateRe
+questsPerMinutePerProje
+ctPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: 
+"gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "genera
+tivelanguage.googleapis
+.com/generate_content_f
+ree_tier_requests"
+  quota_id: "GenerateRe
+questsPerDayPerProjectP
+erModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: 
+"gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 23
+}
+]

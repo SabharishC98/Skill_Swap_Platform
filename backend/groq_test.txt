@@ -1,0 +1,32 @@
+﻿[
+    {
+        "q":  "What is the purpose of the \u0027pubspec.yaml\u0027 file in a Flutter project?",
+        "options":  [
+                        "To write platform-specific code",
+                        "To declare dependencies and configurations for the project",
+                        "To store sensitive data like API keys",
+                        "To define the UI layout of the app"
+                    ],
+        "answer":  "To declare dependencies and configurations for the project"
+    },
+    {
+        "q":  "Which of the following widgets is used to create a scrollable list of children in Flutter?",
+        "options":  [
+                        "Container",
+                        "Stack",
+                        "ListView",
+                        "Row"
+                    ],
+        "answer":  "ListView"
+    },
+    {
+        "q":  "What is the name of the concept in Flutter that allows you to separate the presentation layer from the business logic, making it easier to test and maintain your code?",
+        "options":  [
+                        "Provider",
+                        "MVVM",
+                        "BLoC",
+                        "MVC"
+                    ],
+        "answer":  "BLoC"
+    }
+]
